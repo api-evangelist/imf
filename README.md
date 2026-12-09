@@ -1,4 +1,4 @@
-# IMF Data
+# International Monetary Fund
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -68,9 +68,9 @@ International Monetary Fund data REST API for accessing financial statistics, ec
 
 **Areas:** Financial Data · Economic Indicators · Balance of Payments · Exchange Rates · International Finance · SDMX · Macroeconomics · Fiscal Policy · Monetary Statistics · Government Finance
 
-## IMF Data on APIs.io
+## International Monetary Fund on APIs.io
 
-Everything profiled for IMF Data is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/imf/](https://apis.io/providers/imf/)** — or go straight to one of the APIs or properties below.
+Everything profiled for International Monetary Fund is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/imf/](https://apis.io/providers/imf/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (2)
 
@@ -85,9 +85,9 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Imf Agentic Access](https://apis.io/agentic-access/imf/imf-agentic-access/)
+- [International Monetary Fund Agentic Access](https://apis.io/agentic-access/imf/imf-agentic-access/)
 
-#### JSON Schema (4)
+#### JSON Schema (8)
 
 The data models the API reads and writes.
 
@@ -95,13 +95,18 @@ The data models the API reads and writes.
 - [DataMessage](https://apis.io/schemas/imf/data-message/)
 - [DataStructure](https://apis.io/schemas/imf/data-structure/)
 - [Dataflow](https://apis.io/schemas/imf/dataflow/)
+- [Codelist](https://apis.io/schemas/imf/imf-codelist/)
+- [DataMessage](https://apis.io/schemas/imf/imf-data-message/)
+- [DataStructure](https://apis.io/schemas/imf/imf-data-structure/)
+- [Dataflow](https://apis.io/schemas/imf/imf-dataflow/)
 
-#### JSON-LD (2)
+#### JSON-LD (3)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [context Context](https://apis.io/jsonld/imf/context/)
 - [Imf Api Context](https://apis.io/jsonld/imf/imf-api/)
+- [Imf Context](https://apis.io/jsonld/imf/imf-context/)
 
 #### Examples (3)
 
@@ -118,35 +123,36 @@ Postman and Open Collection request collections.
 - [IMF SDMX 3.0 Data API](https://apis.io/collections/imf/open-imf-data-api/)
 - [IMF SDMX 3.0 Data Structure API](https://apis.io/collections/imf/open-imf-structure-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
-- [IMF Data — jsonschema rules](https://apis.io/rules/imf/imf-jsonschema-spectral-rules/)
+- [International Monetary Fund — jsonschema rules](https://apis.io/rules/imf/imf-jsonschema-spectral-rules/)
+- [International Monetary Fund API Rules](https://apis.io/rules/imf/imf-rules/)
 
 #### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Imf Domain Security](https://apis.io/security/imf/imf-domain-security/)
+- [International Monetary Fund Domain Security](https://apis.io/security/imf/imf-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Imf Plans Pricing](https://apis.io/plans/imf/imf-plans-pricing/)
+- [International Monetary Fund Plans Pricing](https://apis.io/plans/imf/imf-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Imf Rate Limits](https://apis.io/rate-limits/imf/imf-rate-limits/)
+- [International Monetary Fund Rate Limits](https://apis.io/rate-limits/imf/imf-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Imf Finops](https://apis.io/finops/imf/imf-finops/)
+- [International Monetary Fund Finops](https://apis.io/finops/imf/imf-finops/)
 
 ## Where to find this API
 
@@ -160,18 +166,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 27.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 54.3 |
+| Contract quality | 61.5 |
 | Contract governance | 9.8 |
-| Operational transparency | 26.3 |
+| Operational transparency | 23.8 |
 | Developer ergonomics | 7.1 |
-| Access clarity | 15.8 |
+| Access clarity | 12.8 |
 
-**Agent readiness 22.9** — agent-aware
+**Agent readiness 36.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -181,8 +187,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | na |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -194,8 +200,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 9.8** — Payments
+**Regulatory alignment 4.5** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/imf/](https://apis.io/providers/imf/).
 
@@ -203,7 +216,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for IMF Data: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for International Monetary Fund: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
